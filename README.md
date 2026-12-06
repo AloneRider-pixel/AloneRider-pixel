@@ -27,7 +27,7 @@ I prioritize understandable service boundaries, validated API contracts, persist
 
 | Project | What it demonstrates |
 |---|---|
-| [StockSense AI](https://github.com/AloneRider-pixel/stocksense-ai) | Market-data ingestion, FastAPI, PostgreSQL, Redis, background workers, chronological model evaluation; API deployed on Render free tier ([live API docs](https://stocksense-ai-zvo7.onrender.com/docs), slow on first request), CI lint and tests on every push |
+| [StockSense AI](https://github.com/AloneRider-pixel/stocksense-ai) | Market-data ingestion, FastAPI, PostgreSQL, Redis, background workers, chronological model evaluation; API deployed on Render free tier ([live API docs](https://stocksense-ai-zvo7.onrender.com/docs), slow on first request) with a CI job that builds and smoke-tests the Docker container, plus lint and tests on every push |
 | [Aegis](https://github.com/AloneRider-pixel/aegis) | Incident investigation over simulated telemetry with a LangGraph workflow, bounded tool execution, human-approved remediation; keyword-search baseline, semantic retrieval planned |
 | [Enterprise AI Support Agent](https://github.com/AloneRider-pixel/enterprise-ai-agent) | Reference implementation (not deployed): pgvector plus full-text retrieval, reranking step, cited answers, JWT auth with admin check, LangGraph agent; includes a 57-question [Ragas evaluation](https://github.com/AloneRider-pixel/enterprise-ai-agent#ragas-evaluation-57-questions) plus a 60-question SQuAD-sample eval comparing local embeddings vs BM25, with limitations stated |
 | [Support KB MCP Server](https://github.com/AloneRider-pixel/support-kb-mcp-server) | Model Context Protocol server (Python SDK, stdio) exposing a support knowledge base as tools, with end-to-end MCP client tests in CI |
@@ -50,7 +50,7 @@ I prioritize understandable service boundaries, validated API contracts, persist
 
 **Primary:** Python, SQL, FastAPI, REST APIs, PostgreSQL, Pytest, Git, GitHub Actions.
 
-**Used across projects:** Redis, background workers, authentication and authorization, CI/CD (GitHub Actions), data validation, structured logging.
+**Used in projects:** Docker, Kubernetes, Terraform, Playwright (project-level use, not professional experience). Redis, background workers, authentication and authorization, CI/CD (GitHub Actions), data validation, structured logging.
 
 **Additional project areas:** LangGraph and RAG, pgvector, Airflow, dbt, Kafka, OpenTelemetry.
 

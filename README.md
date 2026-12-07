@@ -2,11 +2,13 @@
 
 # Himanshu Bisht
 
-### Graduate Software Engineer | Python Backend · APIs · Reliability
+### Python backend projects, with tests you can run
 
-2025 Computer Science graduate focused on Python services, REST APIs, databases, automated testing, and reliable application design. My projects also explore AI-assisted workflows and data platforms.
+I build Python services and AI tools. Start with a market forecast scored against a baseline, a support answer you can trace to its source, or a small MCP server you can test from a client.
 
-[Portfolio](https://alonerider-pixel.github.io/) · [LinkedIn](https://www.linkedin.com/in/himanshu-bisht-ab6762203/) · [Email](mailto:bihimanshu21@gmail.com)
+[Portfolio](https://alonerider-pixel.github.io/) · [StockSense AI](https://github.com/AloneRider-pixel/stocksense-ai) · [Enterprise AI Support Agent](https://github.com/AloneRider-pixel/enterprise-ai-agent) · [Support KB MCP Server](https://github.com/AloneRider-pixel/support-kb-mcp-server)
+
+[LinkedIn](https://www.linkedin.com/in/himanshu-bisht-ab6762203/) · [Email](mailto:bihimanshu21@gmail.com)
 
 [![Profile CI](https://github.com/AloneRider-pixel/AloneRider-pixel/actions/workflows/ci.yml/badge.svg)](https://github.com/AloneRider-pixel/AloneRider-pixel/actions/workflows/ci.yml)
 

@@ -27,12 +27,12 @@ I prioritize understandable service boundaries, validated API contracts, persist
 
 | Project | What it demonstrates |
 |---|---|
-| [StockSense AI](https://github.com/AloneRider-pixel/stocksense-ai) | Market-data ingestion, FastAPI, PostgreSQL, Redis, background workers, chronological model evaluation; API deployed on Render free tier ([live API docs](https://stocksense-ai-zvo7.onrender.com/docs), slow on first request) with a CI job that builds and smoke-tests the Docker container, plus lint and tests on every push |
-| [Aegis](https://github.com/AloneRider-pixel/aegis) | Incident investigation over simulated telemetry with a LangGraph workflow, bounded tool execution, human-approved remediation; keyword-search baseline, semantic retrieval planned |
+| [StockSense AI](https://github.com/AloneRider-pixel/stocksense-ai) | Market-data ingestion, FastAPI, PostgreSQL, Redis, background workers, chronological model evaluation; Render deployment configuration in the repo with a CI job that builds and smoke-tests the Docker container, plus lint and tests on every push |
+| [Aegis](https://github.com/AloneRider-pixel/aegis) | Incident investigation over simulated telemetry with a LangGraph workflow, bounded tool execution, human-approved remediation; rule-based workflow over synthetic incidents; no LLM call in the investigation chain |
 | [Enterprise AI Support Agent](https://github.com/AloneRider-pixel/enterprise-ai-agent) | Reference implementation (not deployed): pgvector plus full-text retrieval, reranking step, cited answers, JWT auth with admin check, LangGraph agent; includes a 57-question [Ragas evaluation](https://github.com/AloneRider-pixel/enterprise-ai-agent#ragas-evaluation-57-questions) plus a 60-question SQuAD-sample eval comparing local embeddings vs BM25, with limitations stated |
-| [Support KB MCP Server](https://github.com/AloneRider-pixel/support-kb-mcp-server) | Model Context Protocol server (Python SDK, stdio) exposing a support knowledge base as tools, with end-to-end MCP client tests in CI |
+| [Support KB MCP Server](https://github.com/AloneRider-pixel/support-kb-mcp-server) | Model Context Protocol server (Python SDK, stdio) exposing a support knowledge base as tools, with MCP-client tests against a synthetic knowledge base |
 | [Agent Spec Toolkit](https://github.com/AloneRider-pixel/agent-spec-toolkit) | Linting and evaluation for LLM agent specs: structural lint of a 279-spec library, BM25-vs-embeddings routing eval (66 labeled tasks), and rule-adherence behavior tests with measured violation rates |
-| [Cloud Data Platform](https://github.com/AloneRider-pixel/cloud-data-platform) | Python/SQL ingestion, Airflow, dbt, replay-safe processing, data-quality gates |
+| [Cloud Data Platform](https://github.com/AloneRider-pixel/cloud-data-platform) | Python/SQL batch ingestion, PostgreSQL, MinIO, and data-validation checks; dbt is a scaffold |
 | [ForgeAI](https://github.com/AloneRider-pixel/forgeai) | Pull-request risk analysis, deterministic checks, bounded AI assistance |
 | [Event-Driven Platform](https://github.com/AloneRider-pixel/event-driven-platform) | Kafka-based workflows, event contracts, retries, idempotency, failure handling |
 
@@ -52,7 +52,7 @@ I prioritize understandable service boundaries, validated API contracts, persist
 
 **Used in projects:** Docker, Kubernetes, Terraform, Playwright (project-level use, not professional experience). Redis, background workers, authentication and authorization, CI/CD (GitHub Actions), data validation, structured logging.
 
-**Additional project areas:** LangGraph and RAG, pgvector, Airflow, dbt, Kafka, OpenTelemetry.
+**Additional project areas:** LangGraph and RAG, pgvector, Kafka, OpenTelemetry.
 
 ## What I am looking for
 

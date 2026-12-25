@@ -4,6 +4,8 @@
 
 ### Python backend projects, with tests you can run
 
+**[CareerOS: know which jobs are real before you apply](https://alonerider-pixel.github.io/careeros/)** - checks a job posting against the company's own career page, shows where you match and where you do not, and keeps each application next to the source of its status.
+
 I build Python services and AI tools. Start with a market forecast scored against a baseline, a support answer you can trace to its source, or a small MCP server you can test from a client.
 
 [Portfolio](https://alonerider-pixel.github.io/) · [StockSense AI](https://github.com/AloneRider-pixel/stocksense-ai) · [Enterprise AI Support Agent](https://github.com/AloneRider-pixel/enterprise-ai-agent) · [Support KB MCP Server](https://github.com/AloneRider-pixel/support-kb-mcp-server)
